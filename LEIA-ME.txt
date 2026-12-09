@@ -1,0 +1,24 @@
+NOSSO FINANCEIRO — PROTÓTIPO GRATUITO
+
+O QUE É
+Protótipo web responsivo, dark, com dashboard, cadastro de lançamentos, metas,
+exportação CSV e backup JSON.
+
+IMPORTANTE — LIMITAÇÃO DESTA VERSÃO
+Os dados ficam no armazenamento local do navegador (localStorage). Não existe
+login, banco online nem sincronização entre David e Samira. Não coloque dados
+financeiros reais nesta versão se ela for publicada em link aberto.
+
+COMO ABRIR
+1. Extraia o ZIP.
+2. Abra index.html no navegador para testar localmente.
+
+COMO TER UM LINK GRATUITO
+É possível publicar os arquivos estáticos usando GitHub Pages ou Vercel no plano
+gratuito. Isso gera um endereço web, mas NÃO torna os dados compartilhados.
+Para o casal compartilhar dados com segurança, a próxima etapa é criar um projeto
+Supabase gratuito, configurar autenticação e conectar o site ao banco com políticas
+de acesso. Não publique chaves secretas no frontend.
+
+O protótipo não contém os dados financeiros preenchidos na planilha.
+A integração com Excel/Google Sheets e sincronização ainda não está implementada.
